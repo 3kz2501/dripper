@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+# 自分で変換した Laya のモデル(約 934MB)
+models/
+# 手元の開発環境の設定(公開しない)
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+*.log
